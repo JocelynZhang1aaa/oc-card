@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "coordinateConvention": "[left, top, right, bottom]，右边与下边不包含在内；logicalRect 基于任务提供的标注画布，sourceRect 为实际原图像素，分别按宽高比例换算并四舍五入。素材不缩放。",
+  "generation": "首版原图仅复制截图与 Pillow 矩形裁切，原件完整保留；2026-11-29按用户新增需求生成四格插画用于3个新世界及宿命感独立图片，原始生成文件保留在generated目录，裁切去除中央分隔线，JPEG quality=95、subsampling=0。", 
+  "sources": [
+    {"id": 1, "role": "首页", "path": "/Users/jocelynsworkmac/.workbuddy/clipboard-images/clipboard-2026-11-29T11-59-18-736Z-03cd1035.jpg", "original": "originals/ref-1.jpg", "size": [852,1846], "logicalSize": [498,1080]},
+    {"id": 2, "role": "角色一", "path": "/Users/jocelynsworkmac/.workbuddy/clipboard-images/clipboard-2026-11-29T11-59-18-737Z-da116a48.jpg", "original": "originals/ref-2.jpg", "size": [853,1844], "logicalSize": [500,1080]},
+    {"id": 3, "role": "角色二", "path": "/Users/jocelynsworkmac/.workbuddy/clipboard-images/clipboard-2026-11-29T11-59-18-737Z-50ac1b7e.jpg", "original": "originals/ref-3.jpg", "size": [852,1846], "logicalSize": [498,1080]},
+    {"id": 4, "role": "女生原图", "path": "/Users/jocelynsworkmac/.workbuddy/clipboard-images/clipboard-2026-11-29T11-59-18-738Z-8a400db0.jpg", "original": "originals/ref-4.jpg", "size": [1122,1402], "logicalSize": [864,1080]},
+    {"id": 5, "role": "关系页", "path": "/Users/jocelynsworkmac/.workbuddy/clipboard-images/clipboard-2026-11-29T11-59-18-738Z-899f35e7.jpg", "original": "originals/ref-5.jpg", "size": [852,1846], "logicalSize": [498,1080]},
+    {"id": 6, "role": "加载页", "path": "/Users/jocelynsworkmac/.workbuddy/clipboard-images/clipboard-2026-11-29T11-59-18-739Z-cbfb2277.jpg", "original": "originals/ref-6.jpg", "size": [853,1844], "logicalSize": [500,1080]},
+    {"id": 7, "role": "结果页", "path": "/Users/jocelynsworkmac/.workbuddy/clipboard-images/clipboard-2026-11-29T11-59-18-739Z-647c470e.jpg", "original": "originals/ref-7.jpg", "size": [852,1846], "logicalSize": [498,1080]},
+    {"id": 8, "role": "新增世界与宿命感插画（旧版保留）", "original": "generated/Create_a_perfectly_aligned_2_b_2026-11-29T12-55-54.png", "size": [1536,1024], "operation": "generatedContactSheet"},
+    {"id": 9, "role": "意象版宿命感与末日科技", "original": "generated/Create_a_2_panel__side_by_side_2026-11-29T13-07-23.png", "size": [1536,768], "operation": "generatedContactSheet"}
+  ],
+  "assets": [
+    {"file":"mood-0.jpg","source":1,"logicalRect":[39,305,167,364],"sourceRect":[67,521,286,622],"size":[219,101]},
+    {"file":"mood-1.jpg","source":1,"logicalRect":[181,305,306,364],"sourceRect":[310,521,524,622],"size":[214,101],"notes":"缩进选中框，右边界停在勾选标记左侧。"},
+    {"file":"mood-2.jpg","source":1,"logicalRect":[333,305,461,364],"sourceRect":[570,521,789,622],"size":[219,101]},
+    {"file":"mood-3.jpg","source":1,"logicalRect":[39,403,167,450],"sourceRect":[67,689,286,769],"size":[219,80]},
+    {"file":"mood-4.jpg","source":1,"logicalRect":[178,403,321,450],"sourceRect":[305,689,549,769],"size":[244,80]},
+    {"file":"mood-5.jpg","source":1,"logicalRect":[333,403,461,450],"sourceRect":[570,689,789,769],"size":[219,80]},
+    {"file":"background-0.jpg","source":1,"logicalRect":[35,785,120,841],"sourceRect":[60,1342,205,1437],"size":[145,95],"notes":"右侧缩进避开勾，略去外围选中框和下方文字。"},
+    {"file":"background-1.jpg","source":1,"logicalRect":[147,781,247,841],"sourceRect":[251,1335,423,1437],"size":[172,102]},
+    {"file":"background-2.jpg","source":1,"logicalRect":[261,781,368,841],"sourceRect":[447,1335,630,1437],"size":[183,102]},
+    {"file":"background-3.jpg","source":1,"logicalRect":[383,781,463,841],"sourceRect":[655,1335,792,1437],"size":[137,102]},
+    {"file":"relation-0.jpg","source":5,"logicalRect":[40,333,104,376],"sourceRect":[68,569,178,643],"size":[110,74],"notes":"右侧缩进避开勾，无下方标签。"},
+    {"file":"relation-1.jpg","source":5,"logicalRect":[132,332,205,376],"sourceRect":[226,567,351,643],"size":[125,76]},
+    {"file":"relation-2.jpg","source":5,"logicalRect":[218,332,290,376],"sourceRect":[373,567,496,643],"size":[123,76]},
+    {"file":"relation-3.jpg","source":5,"logicalRect":[304,332,375,376],"sourceRect":[520,567,642,643],"size":[122,76]},
+    {"file":"relation-4.jpg","source":5,"logicalRect":[388,332,461,376],"sourceRect":[664,567,789,643],"size":[125,76]},
+    {"file":"avatar-male.jpg","source":2,"logicalRect":[24,235,129,372],"sourceRect":[41,401,220,635],"size":[179,234],"notes":"右侧缩进避开刷新按钮，底边位于随机按钮上方；头部完整，右肩范围略少，保留原图边缘星饰与灰底。"},
+    {"file":"avatar-female.jpg","source":4,"operation":"byteCopy","sourceRect":[0,0,1122,1402],"size":[1122,1402],"notes":"女生原图完整复制，含星轨背景，无界面文字。"},
+    {"file":"portrait-male.jpg","source":5,"logicalRect":[49,183,198,291],"sourceRect":[84,313,339,497],"size":[255,184],"notes":"左侧从标注 x38 缩进到49，避开星饰；保留完整脸与发型。"},
+    {"file":"portrait-female.jpg","source":5,"logicalRect":[287,183,439,291],"sourceRect":[491,313,751,497],"size":[260,184]},
+    {"file":"preview.jpg","source":5,"logicalRect":[24,797,476,942],"sourceRect":[41,1362,814,1610],"size":[773,248],"notes":"按要求保留原图及左下标题、字幕、渐变遮罩。"},
+    {"file":"cover.jpg","source":7,"logicalRect":[39,223,462,580],"sourceRect":[67,381,790,991],"size":[723,610],"notes":"完整保留封面图、命定的相遇、OC STORY 及原有小字。"},
+    {"file":"loading.jpg","source":6,"operation":"byteCopy","sourceRect":[0,0,853,1844],"size":[853,1844],"notes":"完整复制，城堡未裁切；原状态栏、返回键、小程序胶囊、加载标题和字幕仍在图中，需由主代码覆盖对应区域。"},
+    {"file":"crop-review.jpg","operation":"contactSheet","size":[1120,1620],"notes":"22 张素材的审查拼图，不用于业务 UI。"},
+    {"file":"background-4.jpg","source":8,"sourceRect":[0,0,764,508],"size":[764,508],"notes":"悬疑世界，雨夜迷雾旧宅。"},
+    {"file":"background-5.jpg","source":8,"sourceRect":[772,0,1536,508],"size":[764,508],"notes":"末日科技，废墟与发光能源核心。"},
+    {"file":"background-6.jpg","source":8,"sourceRect":[0,516,764,1024],"size":[764,508],"notes":"古代架空，月下中国古典宫殿。"},
+    {"file":"mood-fate.jpg","source":8,"sourceRect":[772,516,1536,1024],"size":[764,508],"notes":"旧版宿命感（留存不在页面使用）。"},
+    {"file":"mood-fate-abstract.jpg","source":9,"sourceRect":[0,0,766,768],"size":[766,768],"notes":"现用意象版宿命感，柔光交错的丝带与星雾，无人物。"},
+    {"file":"background-5-abstract.jpg","source":9,"sourceRect":[770,0,1536,768],"size":[766,768],"notes":"现用意象版末日科技，雾中的碎光，不含具体城市与机器。"}
+  ],
+  "quality": {
+    "visualInspection": "已使用 ViewImage 检查七张原件和裁切拼图；氛围、背景与关系小图未见标签文字、勾选或选中框残留；头像面部完整。",
+    "limitations": [
+      "图片源自截图，已有低饱和、淡紫灰蒙层和 JPEG 压缩，无法恢复底层独立高清原画。",
+      "小图原生高度仅74至102像素，不宜大幅放大；不同选项比例不一致，建议主代码按容器 object-fit: cover。",
+      "为避开标签仅取图片上半部；选中项额外缩窄右侧，不含整张原始选项背景。",
+      "男性底剪影右肩略裁，保留原图星饰、灰白背景，无透明通道。",
+      "预览、封面和加载页文字按要求保留；覆盖时须避免 CSS 再裁切城堡。"
+    ],
+    "decor": "未生成 decor.png，避免留下 UI 文字边角；星轨装饰由主代码自行绘制。"
+  }
+}

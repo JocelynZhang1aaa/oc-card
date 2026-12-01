@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbfaff">
+  <meta name="description" content="选择故事氛围，设定你的两位原创角色，拆开一张属于你们的 OC 剧情卡。">
+  <title>OC 剧情卡盲盒 · OC Blind Box</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23f4f1ff'/%3E%3Cpath d='M32 7Q32 32 57 32Q32 32 32 57Q32 32 7 32Q32 32 32 7' fill='%239c9bd0'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page-shell" id="shell">
+    <div class="celestial" aria-hidden="true">
+      <svg viewBox="0 0 500 1080" preserveAspectRatio="xMidYMax meet">
+        <g fill="none" stroke="#bbb7cb" stroke-width=".8" opacity=".35"><path d="M-110 226C70 -8 310 -43 603 -8"/><path d="M-115 654C13 399 410 444 569 229"/><path d="M-100 1040C23 701 381 881 575 593"/><path d="M-96 1140C182 933 400 1038 569 863"/><path d="M334 -42C254 9 431 135 508 97"/><path d="M-17 837C135 689 258 805 470 699"/></g>
+        <g fill="#9997ac" opacity=".67"><path d="M92 64Q92 77 105 77Q92 77 92 90Q92 77 79 77Q92 77 92 64"/><path d="M479 178Q479 196 493 196Q479 196 479 214Q479 196 465 196Q479 196 479 178"/><path d="M459 449Q459 464 474 464Q459 464 459 479Q459 464 444 464Q459 464 459 449"/><path d="M477 628Q477 643 491 643Q477 643 477 660Q477 643 463 643Q477 643 477 628"/><path d="M40 869Q40 882 52 882Q40 882 40 895Q40 882 28 882Q40 882 40 869"/><path d="M365 971Q365 986 380 986Q365 986 365 1001Q365 986 350 986Q365 986 365 971"/></g>
+        <g fill="#c3bedc" opacity=".65"><path d="M456 221Q456 231 467 231Q456 231 456 242Q456 231 445 231Q456 231 456 221"/><path d="M475 486Q475 495 484 495Q475 495 475 504Q475 495 466 495Q475 495 475 486"/><path d="M28 710Q28 717 35 717Q28 717 28 724Q28 717 21 717Q28 717 28 710"/><path d="M455 1032Q455 1044 467 1044Q455 1044 455 1056Q455 1044 443 1044Q455 1044 455 1032"/></g>
+      </svg>
+    </div>
+    <header id="header" class="header"></header>
+    <main id="main"></main>
+    <footer class="page-footer" id="footer">你的专属 OC <span>✦</span></footer>
+  </div>
+  <dialog id="modal" class="modal"><div id="modal-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
